@@ -1,6 +1,6 @@
 {
   "name": "electron-dependencies",
-  "version": "0.5.469",
+  "version": "0.5.470",
   "description": "Programmatically determines as many dependency versions as possible from Electron",
   "main": "index.json",
   "repository": {
