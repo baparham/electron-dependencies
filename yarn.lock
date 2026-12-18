@@ -1474,7 +1474,7 @@ __metadata:
     jest: ^29.2.2
     js-yaml: ^4.1.0
     minimist: ^1.2.5
-    process-versions: ^0.3.134
+    process-versions: ^0.3.135
     semver: ^7.6.3
     ts-jest: ^29.0.3
     typescript: ^4.8.4
@@ -2991,10 +2991,10 @@ fsevents@^2.3.2:
   languageName: node
   linkType: hard
 
-"process-versions@npm:^0.3.134":
-  version: 0.3.134
-  resolution: "process-versions@npm:0.3.134"
-  checksum: 621a86f632a8533deb8f29ec184b5a2a90736e6b6000aa984f7668792aedc5958df879717c107538eaed134f1a98c9a987ed3cd5324797482fbab785ebc047d3
+"process-versions@npm:^0.3.135":
+  version: 0.3.135
+  resolution: "process-versions@npm:0.3.135"
+  checksum: a8baf1fccf808e5bb21099af95014bea465af016124395f4217765e82889787f42f631577d97e81b798ae1e014cb0d5f04037f08c099da1cb2ac0206285fc2ba
   languageName: node
   linkType: hard
 
